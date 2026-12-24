@@ -10,6 +10,7 @@ function App() {
   return (
     <>
       <h1>Code with pavan</h1>
+      <h2>React github actions workflow</h2>
     </>
   );
 }
